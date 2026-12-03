@@ -15,4 +15,19 @@ The release does not bundle the Xbox 360 game package, title update, DLC, or sav
 
 ## v0.1.0
 
-See THIRD_PARTY_NOTICES.md for upstream credits and licenses.
+- Fixed the startup black screen in the deko3d renderer.
+- Expanded the shader library to 17,993 entries, including the shaders identified during enemy rendering tests.
+- Disabled automatic frame captures in the release configuration.
+
+## Credits
+
+- **Zumoly** for the Dungeon Defenders Switch adaptation, hardware testing, and release. [GitHub profile](https://github.com/Zumoly)
+- **Trendy Entertainment** for the original Dungeon Defenders. **Epic Games** for Unreal Engine 3. [Dungeon Defenders development feature](https://www.unrealengine.com/blog/dungeon-defenders)
+- **ChanseyIsTheBest** for the Renut Ultimate porting base, Switch renderer adaptations, and shader tooling. [Renut Ultimate base](https://github.com/ChanseyIsTheBest/renut_nx_ultimate_base) · [renut-nx](https://github.com/ChanseyIsTheBest/renut-nx)
+- **masterspike52 and the reNut contributors** for the Direct3D-level renderer. [reNut](https://github.com/masterspike52/reNut)
+- **Tom Clay and the ReXGlue contributors**, building on work by **Ben Vanik and the Xenia contributors**, for static recompilation and Xbox 360 runtime support. [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk) · [Xenia](https://xenia.jp/)
+- **hedge-dev and the XenosRecomp contributors** for Xbox 360 shader translation. [XenosRecomp](https://github.com/hedge-dev/XenosRecomp)
+- **StevensND and the nfsmw-nx contributors** for the Switch SDK layer, tooling, and profiling work. [nfsmw-nx](https://github.com/StevensND/nfsmw-nx)
+- **fincs, devkitPro, and switchbrew** for deko3d, uam, devkitA64, and libnx. [devkitPro](https://devkitpro.org/) · [libnx](https://github.com/switchbrew/libnx) · [deko3d](https://github.com/devkitPro/deko3d)
+
+Both release archives include `THIRD_PARTY_NOTICES.md` with the full acknowledgements and license information. [Release downloads](https://github.com/Zumoly/dungeon-defenders-nx/releases/tag/v0.1.0)
