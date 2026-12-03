@@ -15,9 +15,4 @@ The release does not bundle the Xbox 360 game package, title update, DLC, or sav
 
 ## v0.1.0
 
-- Fixes the black screen at startup.
-- Expands the embedded shader library to 17,993 entries, including shader coverage for enemy models.
-- Disables automatic graphics captures.
-- Uses the build without the experimental cheats menu and combat hooks.
-
 See THIRD_PARTY_NOTICES.md for upstream credits and licenses.
