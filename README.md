@@ -13,8 +13,11 @@ Download the Switch ZIP from the [releases page](https://github.com/Zumoly/dunge
 
 The release does not bundle the Xbox 360 game package, title update, DLC, or saves.
 
-## v0.1.0
+## DLC
 
+The clean Switch build supports Xbox 360 Marketplace DLC for title ID `58410B6D`. Copy your own intact DLC package files into `switch/dundef/dlc/`, next to `dundef.nro`, and relaunch the game. The loader searches subfolders and reads package contents in place. Keep the DLC as Xbox 360 packages.
+ 
+## v0.1.0
 - Fixed the startup black screen in the deko3d renderer.
 - Expanded the shader library to 17,993 entries, including the shaders identified during enemy rendering tests.
 - Disabled automatic frame captures in the release configuration.
